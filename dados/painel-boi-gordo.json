@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-30 17:59:00",
+  "atualizadoEm": "2026-12-01 17:59:00",
   "referenciasAtualizadasEm": "2026-07-15 10:21:00",
   "fonte": "B3 oficial (curva automática); demais referências preservadas com data própria",
   "indicadores": [
@@ -42,71 +42,63 @@
       "dataFonte": "2026-07-15 10:21:00"
     },
     {
-      "venc": "BGIX26",
-      "mes": "nov/26",
-      "valor": 397.15,
-      "agio": null,
-      "tipo": "futuro",
-      "dataFonte": "2026-11-30 16:29:00"
-    },
-    {
       "venc": "BGIZ26",
       "mes": "dez/26",
-      "valor": 408.7,
+      "valor": 405.4,
       "agio": null,
       "tipo": "futuro",
-      "dataFonte": "2026-11-30 17:59:00"
+      "dataFonte": "2026-12-01 17:59:00"
     },
     {
       "venc": "BGIF27",
       "mes": "jan/27",
-      "valor": 410.7,
+      "valor": 409.25,
       "agio": null,
       "tipo": "futuro",
-      "dataFonte": "2026-11-30 17:39:00"
+      "dataFonte": "2026-12-01 17:58:00"
     },
     {
       "venc": "BGIG27",
       "mes": "fev/27",
-      "valor": 411.1,
+      "valor": 410.45,
       "agio": null,
       "tipo": "futuro",
-      "dataFonte": "2026-11-30 16:29:00"
+      "dataFonte": "2026-12-01 17:59:00"
     },
     {
       "venc": "BGIH27",
       "mes": "mar/27",
-      "valor": 410.0,
+      "valor": 411.35,
       "agio": null,
       "tipo": "futuro",
-      "dataFonte": "2026-11-30 17:33:00"
+      "dataFonte": "2026-12-01 17:59:00"
     },
     {
       "venc": "BGIJ27",
       "mes": "abr/27",
-      "valor": 406.65,
+      "valor": 406.75,
       "agio": null,
       "tipo": "futuro",
-      "dataFonte": "2026-11-30 16:28:00"
+      "dataFonte": "2026-12-01 16:18:00"
     },
     {
       "venc": "BGIK27",
       "mes": "mai/27",
-      "valor": 405.25,
+      "valor": 403.5,
       "agio": null,
       "tipo": "futuro",
-      "dataFonte": "2026-11-30 16:29:00"
+      "dataFonte": "2026-12-01 14:17:00"
     },
     {
       "venc": "BGIV27",
       "mes": "out/27",
-      "valor": 413.15,
+      "valor": 411.85,
       "agio": null,
       "tipo": "futuro",
-      "dataFonte": "2026-11-30 15:23:00"
+      "dataFonte": "2026-12-01 15:23:00"
     }
   ],
   "manchetes": [],
   "contexto": [],
-  "atualizadoEmB3": "2026-11-30 17:59:00"
+  "atualizadoEmB3": "2026-12-01 17:59:00"
 }
