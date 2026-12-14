@@ -26,7 +26,7 @@ Padrão: cabeçalho azul-marinho com marca Confinex e sidebar branca no desktop;
 
 ## Backend Supabase
 
-URL `https://fkmdzwjmjlmxqotznvgq.supabase.co`, chave publicável hardcoded em cada página (RLS protege; rotação exige editar N arquivos). Auth `signInWithPassword`, sessão persistida.
+URL `https://fkmdzwjmjlmxqotznvgq.supabase.co`, chave publicável hardcoded em cada página (RLS protege; rotação exige editar N arquivos). Auth `signInWithPassword`, sessão persistida. A interface aceita email ou alias de login; o cliente converte o alias para a conta de email correspondente antes da autenticação, sem elevar o papel `authenticated`.
 
 Tabelas/views por app:
 

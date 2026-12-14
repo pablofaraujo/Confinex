@@ -31,7 +31,7 @@ e telas de mercado podem informar a data da fonte quando isso muda a decisão.
 <script src="./js/cfagro-shell.js" defer></script>
 ```
 
-Página protegida: markup de login com ids `#login #app #email #senha #loginErr` e, no fim do script, `CFAgro.authInit(carregar)` — isso cria `entrar()`/`sair()` globais e mostra `#app` se já houver sessão.
+Página protegida: markup de login com ids `#login #app #email #senha #loginErr` e, no fim do script, `CFAgro.authInit(carregar)` — isso cria `entrar()`/`sair()` globais, normaliza aliases cadastrados para a conta Supabase correspondente e mostra `#app` se já houver sessão. O campo deve usar `type="text"` e o placeholder `login ou email`.
 
 Larguras: padrão 1280px; `<body data-w="md">` = 1100px; `<body data-w="sm">` = 640px (hub).
 

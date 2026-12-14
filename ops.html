@@ -21,7 +21,7 @@ td{vertical-align:top}
   <img src="./confinex-logo.jpg" alt="Logo" style="width:72px;height:72px;border-radius:50%;object-fit:cover;margin-bottom:10px">
   <h1 style="margin-bottom:2px">Agentes e operações</h1>
   <div class="sub" style="margin-bottom:18px;letter-spacing:2px;text-transform:uppercase;font-size:10px">Agentes · automações · segurança</div>
-  <input type="email" id="email" placeholder="seu email" autocomplete="username">
+  <input type="text" id="email" placeholder="login ou email" autocomplete="username">
   <input type="password" id="senha" placeholder="senha" autocomplete="current-password">
   <button class="btn" style="width:100%" onclick="entrar()">Entrar</button>
   <div class="err" id="loginErr"></div>
@@ -73,9 +73,13 @@ const db = window.supabase.createClient(SUPA_URL, SUPA_KEY);
 const fmtDT = s => s? new Date(s).toLocaleString('pt-BR',{dateStyle:'short',timeStyle:'short'}) : '—';
 const minAtras = s => s? Math.round((Date.now()-new Date(s))/60000) : null;
 const esc = t => String(t??'').replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const normalizarLogin = valor => {
+  const login=String(valor??'').trim();
+  return login.toLowerCase()==='msctech' ? 'msctech@cfagro.app' : login;
+};
 
 async function entrar(){
-  const {error} = await db.auth.signInWithPassword({email:document.getElementById('email').value.trim(),password:document.getElementById('senha').value});
+  const {error} = await db.auth.signInWithPassword({email:normalizarLogin(document.getElementById('email').value),password:document.getElementById('senha').value});
   if(error){document.getElementById('loginErr').textContent='Falha no login: '+error.message;return;}
   iniciar();
 }

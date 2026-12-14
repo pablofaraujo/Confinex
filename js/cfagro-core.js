@@ -22,13 +22,23 @@
   const esc = t => String(t??'').replace(/&/g,'&amp;').replace(/</g,'&lt;');
   const minAtras = s => s ? Math.round((Date.now()-new Date(s))/60000) : null;
 
+  // Contas humanas continuam sendo usuários Supabase por e-mail. O alias
+  // evita expor esse detalhe técnico na tela sem ampliar as permissões.
+  const LOGIN_ALIASES = Object.freeze({
+    msctech: 'msctech@cfagro.app'
+  });
+  const normalizarLogin = valor => {
+    const login = String(valor??'').trim();
+    return login.includes('@') ? login : (LOGIN_ALIASES[login.toLowerCase()] || login);
+  };
+
   // ---------- Auth compartilhado ----------
   // Convenção de markup: #login (tela), #app (conteúdo), #email, #senha, #loginErr.
   // A sessão Supabase é uma só para todo o ecossistema.
   function authInit(onReady){
     window.entrar = async function(){
       const {error} = await db.auth.signInWithPassword({
-        email: document.getElementById('email').value.trim(),
+        email: normalizarLogin(document.getElementById('email').value),
         password: document.getElementById('senha').value
       });
       if(error){ document.getElementById('loginErr').textContent = 'Falha no login: '+error.message; return; }
@@ -45,7 +55,7 @@
   }
 
   // ---------- Exposição ----------
-  window.CFAgro = { db, fmtR$, fmtR$2, fmtN, fmtD, fmtDT, addDias, cls, esc, minAtras, authInit };
+  window.CFAgro = { db, fmtR$, fmtR$2, fmtN, fmtD, fmtDT, addDias, cls, esc, minAtras, normalizarLogin, authInit };
   // Atalhos globais — as páginas usam os helpers sem prefixo.
   Object.assign(window, { db, fmtR$, fmtR$2, fmtN, fmtD, fmtDT, addDias, cls, esc, minAtras });
 })();
