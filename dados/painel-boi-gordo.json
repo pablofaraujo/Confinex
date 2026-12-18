@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-17 12:42:00",
+  "atualizadoEm": "2026-12-18 12:36:00",
   "referenciasAtualizadasEm": "2026-07-15 10:21:00",
   "fonte": "B3 oficial (curva automática); demais referências preservadas com data própria",
   "indicadores": [
@@ -44,61 +44,69 @@
     {
       "venc": "BGIZ26",
       "mes": "dez/26",
-      "valor": 394.25,
+      "valor": 394.9,
       "agio": null,
       "tipo": "futuro",
-      "dataFonte": "2026-12-17 12:42:00"
+      "dataFonte": "2026-12-18 12:31:00"
     },
     {
       "venc": "BGIF27",
       "mes": "jan/27",
-      "valor": 404.75,
+      "valor": 404.2,
       "agio": null,
       "tipo": "futuro",
-      "dataFonte": "2026-12-17 12:40:00"
+      "dataFonte": "2026-12-18 12:34:00"
     },
     {
       "venc": "BGIG27",
       "mes": "fev/27",
-      "valor": 407.7,
+      "valor": 407.2,
       "agio": null,
       "tipo": "futuro",
-      "dataFonte": "2026-12-17 12:25:00"
+      "dataFonte": "2026-12-18 12:36:00"
     },
     {
       "venc": "BGIH27",
       "mes": "mar/27",
-      "valor": 408.0,
+      "valor": 407.5,
       "agio": null,
       "tipo": "futuro",
-      "dataFonte": "2026-12-17 12:40:00"
+      "dataFonte": "2026-12-18 12:11:00"
     },
     {
       "venc": "BGIJ27",
       "mes": "abr/27",
-      "valor": 405.15,
+      "valor": 405.35,
       "agio": null,
       "tipo": "futuro",
-      "dataFonte": "2026-12-17 12:39:00"
+      "dataFonte": "2026-12-18 11:37:00"
     },
     {
       "venc": "BGIK27",
       "mes": "mai/27",
-      "valor": 402.0,
+      "valor": 401.5,
       "agio": null,
       "tipo": "futuro",
-      "dataFonte": "2026-12-17 12:32:00"
+      "dataFonte": "2026-12-18 11:22:00"
     },
     {
       "venc": "BGIM27",
       "mes": "jun/27",
-      "valor": 398.35,
+      "valor": 397.75,
       "agio": null,
       "tipo": "futuro",
-      "dataFonte": "2026-12-17 10:11:00"
+      "dataFonte": "2026-12-18 11:19:00"
+    },
+    {
+      "venc": "BGIN27",
+      "mes": "jul/27",
+      "valor": 401.0,
+      "agio": null,
+      "tipo": "futuro",
+      "dataFonte": "2026-12-18 12:03:00"
     }
   ],
   "manchetes": [],
   "contexto": [],
-  "atualizadoEmB3": "2026-12-17 12:42:00"
+  "atualizadoEmB3": "2026-12-18 12:36:00"
 }
