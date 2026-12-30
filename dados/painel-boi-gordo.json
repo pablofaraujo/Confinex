@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-29 14:11:00",
+  "atualizadoEm": "2026-12-30 17:03:00",
   "referenciasAtualizadasEm": "2026-07-15 10:21:00",
   "fonte": "B3 oficial (curva automática); demais referências preservadas com data própria",
   "indicadores": [
@@ -44,77 +44,85 @@
     {
       "venc": "BGIZ26",
       "mes": "dez/26",
-      "valor": 396.1,
+      "valor": 396.5,
       "agio": null,
       "tipo": "futuro",
-      "dataFonte": "2026-12-29 13:59:00"
+      "dataFonte": "2026-12-30 16:47:00"
     },
     {
       "venc": "BGIF27",
       "mes": "jan/27",
-      "valor": 410.0,
+      "valor": 412.5,
       "agio": null,
       "tipo": "futuro",
-      "dataFonte": "2026-12-29 14:11:00"
+      "dataFonte": "2026-12-30 17:03:00"
     },
     {
       "venc": "BGIG27",
       "mes": "fev/27",
-      "valor": 414.9,
+      "valor": 418.05,
       "agio": null,
       "tipo": "futuro",
-      "dataFonte": "2026-12-29 14:10:00"
+      "dataFonte": "2026-12-30 17:02:00"
     },
     {
       "venc": "BGIH27",
       "mes": "mar/27",
-      "valor": 415.8,
+      "valor": 418.7,
       "agio": null,
       "tipo": "futuro",
-      "dataFonte": "2026-12-29 14:11:00"
+      "dataFonte": "2026-12-30 17:01:00"
     },
     {
       "venc": "BGIJ27",
       "mes": "abr/27",
-      "valor": 412.5,
+      "valor": 414.7,
       "agio": null,
       "tipo": "futuro",
-      "dataFonte": "2026-12-29 13:46:00"
+      "dataFonte": "2026-12-30 17:02:00"
     },
     {
       "venc": "BGIK27",
       "mes": "mai/27",
-      "valor": 407.0,
+      "valor": 409.5,
       "agio": null,
       "tipo": "futuro",
-      "dataFonte": "2026-12-29 13:46:00"
+      "dataFonte": "2026-12-30 16:57:00"
     },
     {
       "venc": "BGIM27",
       "mes": "jun/27",
-      "valor": 403.6,
+      "valor": 406.5,
       "agio": null,
       "tipo": "futuro",
-      "dataFonte": "2026-12-29 13:31:00"
+      "dataFonte": "2026-12-30 13:46:00"
+    },
+    {
+      "venc": "BGIQ27",
+      "mes": "ago/27",
+      "valor": 406.0,
+      "agio": null,
+      "tipo": "futuro",
+      "dataFonte": "2026-12-30 16:57:00"
     },
     {
       "venc": "BGIU27",
       "mes": "set/27",
-      "valor": 409.45,
+      "valor": 412.7,
       "agio": null,
       "tipo": "futuro",
-      "dataFonte": "2026-12-29 10:41:00"
+      "dataFonte": "2026-12-30 16:27:00"
     },
     {
       "venc": "BGIV27",
       "mes": "out/27",
-      "valor": 414.0,
+      "valor": 418.3,
       "agio": null,
       "tipo": "futuro",
-      "dataFonte": "2026-12-29 12:02:00"
+      "dataFonte": "2026-12-30 15:32:00"
     }
   ],
   "manchetes": [],
   "contexto": [],
-  "atualizadoEmB3": "2026-12-29 14:11:00"
+  "atualizadoEmB3": "2026-12-30 17:03:00"
 }
